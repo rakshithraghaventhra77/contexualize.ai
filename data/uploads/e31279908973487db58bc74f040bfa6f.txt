@@ -1,0 +1,1 @@
+ContextRAG uses FastAPI, Streamlit, FAISS, BM25, and Gemini to answer questions from uploaded documents. It stores chunks and retrieves the most relevant context.
