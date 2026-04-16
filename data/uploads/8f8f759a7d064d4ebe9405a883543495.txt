@@ -1,1 +1,0 @@
-contexualize.ai helps users chat with uploaded documents. It summarizes files and returns key points.

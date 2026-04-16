@@ -1,1 +1,0 @@
-contexualize.ai retrieves and answers from document context.
